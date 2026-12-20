@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdullah — Doctor, Digital Creator &amp; Body Builder</title>
+  <meta name="description" content="Abdullah — doctor, digital creator and body builder." />
+  <meta name="theme-color" content="#070707" />
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js', 'cinema');
+      /* Omar's opening (Hi → silhouette → I'm Omar) plays first, unless the visitor asked for less motion */
+      /* the old loader intro is gone; the Abdullah intro locks the page itself */
+      d.lang = 'en'; d.dir = 'ltr';
+      d.setAttribute('data-theme', 'dark'); d.style.setProperty('--t', 0);
+      try { localStorage.removeItem('sanad-lang'); } catch (e) {}
+    })();
+  </script>
+  <link rel="preload" href="fonts/jakarta.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="fonts/inter.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="fonts/anton-intro.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="fonts/bodoni-intro-italic.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="fonts/manrope.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="images/four/char/stylish.webp" as="image" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="cinema.css" />
+  <link rel="stylesheet" href="hasan.css" />
+  <link rel="stylesheet" href="hasan2.css" />
+  <link rel="stylesheet" href="four.css" />
+  </head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============ OPENING: loading 0 → 100 % on the left, four images shuffling in one frame on the right ============ -->
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-enter style="--d: 0ms">
+    <a class="brand" href="#top" aria-label="Abdullah — home">Abdullah<span>.</span></a>
+
+    <nav class="nav" id="site-nav" aria-label="Primary" data-i18n-attr="aria-label:nav.label">
+      <ul>
+        <li><a href="#top" aria-current="page">Home</a></li>
+        <li><a href="#story">My story</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-meta">
+      <div class="clock" aria-label="Local time" data-i18n-attr="aria-label:clock.aria">
+        <span class="clock__label" data-i18n="clock.label">Local time</span>
+        <span class="clock__time" data-clock-time>—:—</span>
+        <span class="clock__date" data-clock-date></span>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__label" data-i18n="menu">Menu</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 01 · CHOOSE YOUR CHARACTER
+         The silhouette stands in the centre. The four characters wait around it.
+         Hover (computer) or tap (phone) a character: it travels into the centre, replaces the silhouette,
+         the room takes its colours and its title and lines appear beside it. Click / "Enter" opens its world. ============ -->
+    <section class="cs" id="top" aria-labelledby="cs-title" data-dark-section data-cs>
+      <div class="cs__themes" aria-hidden="true">
+        <i class="cs__theme cs__theme--stylish"></i><i class="cs__theme cs__theme--bb"></i><i class="cs__theme cs__theme--doc"></i><i class="cs__theme cs__theme--dc"></i>
+        <i class="cs__beam"></i>
+      </div>
+      <p class="cs__word" aria-hidden="true" data-cs-word></p>
+
+      <header class="cs__head">
+        <p class="cs__kicker">01 — Characters</p>
+        <h1 class="cs__title" id="cs-title"><span>Choose</span> <span>your</span> <span>character</span></h1>
+      </header>
+
+      <div class="cs__stage" data-cs-stage>
+        <figure class="cs__center" data-cs-center>
+          <img class="cs__sil" src="images/four/char/silhouette.webp" alt="Abdullah's silhouette" width="900" height="1341" decoding="async" draggable="false" data-cs-sil>
+          <i class="cs__floor" aria-hidden="true"></i>
+        </figure>
+
+        <div class="cs__info" id="cs-info" aria-live="polite" data-cs-info>
+          <p class="cs__hint" data-cs-hint><span class="cs__hint-fine">Hover a character</span><span class="cs__hint-touch">Tap a character</span></p>
+          <div class="cs__desc" hidden data-cs-desc>
+            <p class="cs__num" data-cs-num></p>
+            <h2 class="cs__name" data-cs-name></h2>
+            <p class="cs__quote" data-cs-quote></p>
+            <p class="cs__line" data-cs-line></p>
+            <button type="button" class="cs__enter" data-cs-enter>Enter this world <i aria-hidden="true">→</i></button>
+          </div>
+        </div>
+
+        <ul class="cs__picks" role="list" aria-label="Characters">
+          <li class="cs__pick" data-char="stylish" style="--i:0">
+            <button type="button" class="cs__btn" data-cs-pick="stylish" aria-describedby="cs-info">
+              <img src="images/four/char/stylish.webp" alt="" width="862" height="1439" decoding="async" draggable="false">
+              <span class="cs__lbl"><b>01</b>Stylish</span>
+            </button>
+          </li>
+          <li class="cs__pick" data-char="bb" style="--i:1">
+            <button type="button" class="cs__btn" data-cs-pick="bb" aria-describedby="cs-info">
+              <img class="is-wide" src="images/four/char/bodybuilder.webp" alt="" width="900" height="805" decoding="async" draggable="false">
+              <span class="cs__lbl"><b>02</b>Body Builder</span>
+            </button>
+          </li>
+          <li class="cs__pick" data-char="doc" style="--i:2">
+            <button type="button" class="cs__btn" data-cs-pick="doc" aria-describedby="cs-info">
+              <img src="images/four/char/doctor.webp" alt="" width="836" height="1441" decoding="async" draggable="false">
+              <span class="cs__lbl"><b>03</b>Doctor</span>
+            </button>
+          </li>
+          <li class="cs__pick" data-char="dc" style="--i:3">
+            <button type="button" class="cs__btn" data-cs-pick="dc" aria-describedby="cs-info">
+              <img src="images/four/char/creator.webp" alt="" width="900" height="1484" decoding="async" draggable="false">
+              <span class="cs__lbl"><b>04</b>Digital Creator</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 03 · MY STORY — full-screen chapters that move sideways.
+         Phone: swipe left = next, swipe right = back. Computer: drag, trackpad sideways, arrows, ← → keys. ============ -->
+    <section class="st" id="story" aria-roledescription="carousel" aria-labelledby="st-title" data-dark-section data-st tabindex="-1">
+      <h2 class="st__label" id="st-title"><span class="cs__kicker">03 — My story</span> The Evolution of <em>Abdullah</em></h2>
+      <div class="st__view" data-st-view>
+        <ol class="st__track" data-st-track>
+          <li class="st__ch" data-ch="1" aria-roledescription="slide" aria-label="Chapter 1 of 4">
+            <p class="st__ghost" aria-hidden="true">2025</p>
+            <figure class="st__art st__art--video" data-st-media>
+              <video muted loop playsinline preload="none" poster="media/story/ch1.webp" data-st-video><source src="media/story/ch1-loop.mp4" type="video/mp4"></video>
+              <span class="st__tag">Face hidden</span>
+              <button type="button" class="st__play" data-reel-src="media/story/ch1.mp4" data-reel-poster="media/story/ch1.webp" aria-label="Watch the 2025 video"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Watch</span></button>
+            </figure>
+            <div class="st__txt">
+              <p class="st__no"><b>01</b> / 03 · 2025</p>
+              <h3 class="st__name">The Beginning</h3>
+              <p class="st__body">Abdullah started creating content without a clear plan.</p>
+              <p class="st__body">His first videos involved making holes in walls, without revealing his face.</p>
+            </div>
+          </li>
+          <li class="st__ch" data-ch="2" aria-roledescription="slide" aria-label="Chapter 2 of 4">
+            <p class="st__ghost" aria-hidden="true">2026</p>
+            <figure class="st__art st__art--video" data-st-media>
+              <video muted loop playsinline preload="none" poster="media/story/ch2.webp" data-st-video><source src="media/story/ch2-loop.mp4" type="video/mp4"></video>
+              <p class="st__stat" aria-hidden="true"><span data-st-count="50000">0</span><small>followers</small></p>
+              <button type="button" class="st__play" data-reel-src="media/story/ch2.mp4" data-reel-poster="media/story/ch2.webp" aria-label="Watch the 2026 video"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Watch</span></button>
+            </figure>
+            <div class="st__txt">
+              <p class="st__no"><b>02</b> / 03 · 2026</p>
+              <h3 class="st__name">The First Community</h3>
+              <p class="st__body">The series attracted attention, and many people started following Abdullah.</p>
+              <p class="st__body">After reaching 50,000 followers, he decided it was time to reveal his face and start creating content in front of the camera.</p>
+            </div>
+          </li>
+          <li class="st__ch" data-ch="3" aria-roledescription="slide" aria-label="Chapter 3 of 4">
+            <p class="st__ghost" aria-hidden="true">June</p>
+            <figure class="st__art st__art--video" data-st-media>
+              <video muted loop playsinline preload="none" poster="media/story/ch3.webp" data-st-video><source src="media/story/ch3-loop.mp4" type="video/mp4"></video>
+              <p class="st__stat" aria-hidden="true"><span data-st-count="10" data-st-suffix="M">0</span><small>views on some videos</small></p>
+              <button type="button" class="st__play" data-reel-src="media/story/ch3.mp4" data-reel-poster="media/story/ch3.webp" aria-label="Watch the June 2026 video"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Watch</span></button>
+            </figure>
+            <div class="st__txt">
+              <p class="st__no"><b>03</b> / 03 · June 2026</p>
+              <h3 class="st__name">A New Chapter</h3>
+              <p class="st__body">Abdullah started creating content about social anxiety, social experiments and pranks involving people.</p>
+              <p class="st__body">His videos started achieving millions of views, with some reaching over 10 million views.</p>
+            </div>
+          </li>
+          <li class="st__ch st__ch--next" data-ch="4" aria-roledescription="slide" aria-label="Chapter 4 of 4">
+            <p class="st__ghost" aria-hidden="true">Next</p>
+            <div class="st__txt st__txt--end">
+              <p class="st__no">The next chapter</p>
+              <h3 class="st__name st__name--xl">To be continued...</h3>
+              <p class="st__body st__caps">The story is still being written.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="st__ctrl">
+        <button type="button" class="st__arrow" data-st-prev aria-label="Previous chapter"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <ol class="st__dots" data-st-dots>
+          <li><button type="button" data-st-go="0"><span>2025</span></button></li>
+          <li><button type="button" data-st-go="1"><span>2026</span></button></li>
+          <li><button type="button" data-st-go="2"><span>June 2026</span></button></li>
+          <li><button type="button" data-st-go="3"><span>Next</span></button></li>
+        </ol>
+        <button type="button" class="st__arrow" data-st-next aria-label="Next chapter"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <p class="st__swipe" aria-hidden="true">Swipe <i>←</i></p>
+    </section>
+
+    <!-- ============ 04 · CONTACT ============ -->
+    <section class="ct" id="contact" aria-labelledby="ct-title" data-dark-section>
+      <p class="cs__kicker">04 — Contact</p>
+      <h2 class="ct__title" id="ct-title"><span>Let&#8217;s work</span> <span>together</span></h2>
+      <p class="ct__sub">For business inquiries and collaborations.</p>
+      <div class="ct__main">
+        <a class="ct__wa" href="https://wa.me/962795569158" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 1.8a7.9 7.9 0 1 1-4 14.7l-.3-.2-3 .8.8-2.9-.2-.3A7.9 7.9 0 0 1 12 4zm-3.3 3.6c-.2 0-.5 0-.7.3-.3.3-1 .9-1 2.2s1 2.6 1.1 2.8c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.8-.9c-.3-.1-.5-.1-.6.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5.3-.5v-.5l-.8-2c-.2-.5-.4-.4-.6-.4z"/></svg>
+          <span><small>WhatsApp</small>+962 79 556 9158</span>
+          <i aria-hidden="true">→</i>
+        </a>
+        <a class="ct__mail" href="mailto:abuobaidabdallah2@gmail.com"><small>Email</small>abuobaidabdallah2@gmail.com</a>
+      </div>
+      <ul class="ct__social" role="list">
+        <li><a href="https://www.tiktok.com/@abdallahabuobaidd" target="_blank" rel="noopener" aria-label="TikTok @abdallahabuobaidd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.6-.3-3.9-1.1v5.6c0 3.5-2.4 5.9-5.8 5.9-3.3 0-5.6-2.5-5.4-5.7.2-3 2.8-5.4 6.2-5v2.8c-.3-.1-.6-.2-1-.2-1.5 0-2.6 1.2-2.5 2.6.1 1.4 1.2 2.4 2.6 2.4 1.5 0 2.6-1 2.6-2.8V3z"/></svg><span>@abdallahabuobaidd</span></a></li>
+        <li><a href="https://www.instagram.com/abdallahabuobaidd" target="_blank" rel="noopener" aria-label="Instagram abdallahabuobaidd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2.5h9a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5zm0 1.8a3.2 3.2 0 0 0-3.2 3.2v9a3.2 3.2 0 0 0 3.2 3.2h9a3.2 3.2 0 0 0 3.2-3.2v-9a3.2 3.2 0 0 0-3.2-3.2zm4.5 3.4a4.3 4.3 0 1 1 0 8.6 4.3 4.3 0 0 1 0-8.6zm0 1.8a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm4.7-3a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg><span>abdallahabuobaidd</span></a></li>
+        <li><a href="https://snapchat.com/t/NenfhYpc" target="_blank" rel="noopener" aria-label="Snapchat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c2.9 0 5 2.2 5 5.2v2.3l1.3-.4c.6 0 1 .4 1 .8 0 .6-.8.9-1.6 1.2-.4.1-.6.4-.5.8.6 1.6 1.8 2.8 3.3 3.3.3.1.4.4.2.7-.4.6-1.6.8-2.3.9-.2.4-.2 1-.6 1.1-.6.1-1.4-.3-2.4-.1-1.1.2-1.9 1.6-3.4 1.6s-2.3-1.4-3.4-1.6c-1-.2-1.8.2-2.4.1-.4-.1-.4-.7-.6-1.1-.7-.1-1.9-.3-2.3-.9-.2-.3-.1-.6.2-.7 1.5-.5 2.7-1.7 3.3-3.3.1-.4-.1-.7-.5-.8-.8-.3-1.6-.6-1.6-1.2 0-.4.4-.8 1-.8l1.3.4V7.8c0-3 2.1-5.2 5-5.2z"/></svg><span>Snapchat</span></a></li>
+      </ul>
+      <footer class="ct__foot"><span>&copy; 2026 Abdullah</span><a href="#top">Back to top ↑</a></footer>
+    </section>
+  </main>
+
+  <!-- ============ 02 · A CHARACTER'S WORLD (filled by four.js from the character that was picked) ============ -->
+  <div class="cw" role="dialog" aria-modal="true" aria-labelledby="cw-title" tabindex="-1" hidden data-cw>
+    <div class="cw__bg" aria-hidden="true" data-cw-bg></div>
+    <div class="cw__scroll" data-cw-scroll>
+      <button type="button" class="cw__back" data-cw-back><i aria-hidden="true">←</i> Characters</button>
+      <section class="cw__hero">
+        <img class="cw__cut" alt="" data-cw-cut decoding="async" draggable="false">
+        <div class="cw__copy">
+          <p class="cw__num" data-cw-num></p>
+          <h2 class="cw__title" id="cw-title" data-cw-title></h2>
+          <p class="cw__quote" data-cw-quote></p>
+          <p class="cw__line" data-cw-line></p>
+        </div>
+        <ol class="cw__dots" aria-hidden="true" data-cw-dots></ol>
+        <p class="cw__scrollcue" aria-hidden="true">Reels <i></i></p>
+      </section>
+      <section class="cw__reels" aria-labelledby="cw-reels-title">
+        <header class="cw__rhead">
+          <h3 id="cw-reels-title">Some reels that reflect my character</h3>
+          <p>A glimpse into this side of Abdullah.</p>
+        </header>
+        <ul class="cw__grid" role="list" data-cw-grid></ul>
+      </section>
+      <nav class="cw__nav" aria-label="Other characters" data-cw-nav></nav>
+    </div>
+  </div>
+
+  <!-- ============ Reel player ============ -->
+  <div class="rp" role="dialog" aria-modal="true" aria-label="Video player" hidden data-rp>
+    <div class="rp__stage">
+      <video class="rp__video" controls playsinline preload="none" data-rp-video></video>
+      <button type="button" class="rp__close" aria-label="Close the video" data-rp-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+
+
+  <!-- Inside a door: the world of one discipline (filled by script.js) -->
+  <!-- Content Creator room only: real photos of Omar, cross-fading behind the room (kept outside the scrolling box) -->
+  <div class="room__bg" aria-hidden="true" data-room-bg><img alt="" decoding="async"><img alt="" decoding="async"></div>
+  <!-- Chef room only: real cooking clips playing one after another (muted) -->
+  <div class="room__bg room__bg--video" aria-hidden="true" data-room-vbg><video muted playsinline preload="none" disablepictureinpicture></video><video muted playsinline preload="none" disablepictureinpicture></video></div>
+  <div class="room" role="dialog" aria-modal="true" aria-labelledby="room-title" tabindex="-1" hidden data-room>
+    <div class="room__inner">
+      <div class="room__top">
+<p class="room__hint" aria-hidden="true" data-i18n="room.hint">Click outside to return</p>
+        <span class="room__door" data-room-num></span>
+      </div>
+      <h2 class="room__title" id="room-title" data-room-title></h2>
+      <p class="room__quote" data-room-quote></p>
+      <p class="room__intro" data-room-intro></p>
+      <div class="room__projects">
+        <div class="room__projects-head">
+          <h3 data-i18n="room.projects">Projects</h3>
+          <span class="room__count" data-room-count></span>
+        </div>
+        <div class="room__grid" data-room-grid></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tile → room transition layer, and the way back -->
+  <div class="tile-zoom" aria-hidden="true" data-zoom></div>
+  <button class="room-back" type="button" data-room-back hidden><i aria-hidden="true">←</i> Back to portfolio</button>
+
+  <!-- Media overlay (Advertisements campaigns + YouTube videos) -->
+  <div class="media-overlay" role="dialog" aria-modal="true" aria-label="Media" hidden data-media>
+    <div class="media-overlay__box" data-media-box>
+      <button class="reel-player__btn media-overlay__close" type="button" aria-label="Close" data-i18n-attr="aria-label:reels.close" data-media-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="media-overlay__content" data-media-content></div>
+    </div>
+  </div>
+
+  <!-- Reel player (opens over the Content Creator room) -->
+  <div class="reel-player" role="dialog" aria-modal="true" aria-label="Video player" data-i18n-attr="aria-label:reels.player" hidden data-reel-player>
+    <div class="reel-player__stage" data-reel-stage>
+      <video class="reel-player__video" playsinline preload="none" data-reel-video></video>
+      <button class="reel-player__big" type="button" tabindex="-1" aria-hidden="true" data-reel-big><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      <button class="reel-player__btn reel-player__close" type="button" aria-label="Close" data-i18n-attr="aria-label:reels.close" data-reel-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="reel-player__bar">
+        <button class="reel-player__btn" type="button" aria-label="Pause" data-reel-play><svg class="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg class="i-play" viewBox="0 0 24 24"><path class="f" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+        <div class="reel-player__progress" data-reel-progress><i data-reel-fill></i></div>
+        <button class="reel-player__btn" type="button" aria-label="Mute" data-reel-mute><svg class="i-sound" viewBox="0 0 24 24"><path class="f" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg><svg class="i-muted" viewBox="0 0 24 24"><path class="f" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="four.js" defer></script>
+  <script src="cinema.js" defer></script>
+</body>
+</html>
